@@ -12,4 +12,4 @@ GateScope Android 앱 설치 파일입니다. 소스는 이 저장소에 없습�
 
 ## 현재 배포
 
-- [GateScope 1.0.10](https://github.com/BottleXu/gatescope-releases/releases/download/v1.0.10/GateScope-1.0.10.apk)
+- [GateScope 1.0.13](https://github.com/BottleXu/gatescope-releases/releases/download/v1.0.13/GateScope-1.0.13.apk)
