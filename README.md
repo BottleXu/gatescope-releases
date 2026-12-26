@@ -2,7 +2,7 @@
 
 GateScope는 블루투스로 가까운 주차차단기를 여는 Android 앱입니다. 처음 사용하려면 **Android 12 이상**인 휴대전화와 해당 차단기의 **공용 QR 코드**가 필요합니다.
 
-[**GateScope 1.0.13 APK 다운로드**](https://github.com/BottleXu/gatescope-releases/releases/download/v1.0.13/GateScope-1.0.13.apk) · [GitHub 배포 페이지](https://github.com/BottleXu/gatescope-releases/releases/latest)
+[**GateScope 1.0.17 APK 다운로드**](https://github.com/BottleXu/gatescope-releases/releases/download/v1.0.17/GateScope-1.0.17.apk) · [GitHub 배포 페이지](https://github.com/BottleXu/gatescope-releases/releases/latest)
 
 ## 1. 앱 설치
 
@@ -33,7 +33,7 @@ GateScope는 블루투스로 가까운 주차차단기를 여는 Android 앱입�
 
 ### 자동 출입
 
-**홈** 또는 **설정**에서 **자동 출입**을 켭니다. 기본값은 꺼짐입니다. Android 13 이상에서는 알림 권한도 허용하세요.
+**홈** 또는 **설정**에서 **자동 출입**을 켭니다. 기본값은 꺼짐입니다. Android 13 이상에서는 알림 권한도 허용하세요. 같은 화면에서 **보행**, **차량**, **자동**을 고릅니다.
 
 - 앱이 블루투스 신호 변화로 접근을 감지하면 열림을 요청합니다. 결과는 알림으로 확인할 수 있습니다.
 - 이미 차단기 가까이에서 자동 출입을 켜면 처음부터 신호가 강해 요청을 보내지 않을 수 있습니다. 이때는 **차단기 열기**를 사용하세요.
